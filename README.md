@@ -358,8 +358,8 @@ Ce projet est sous licence **MIT** - voir le fichier [LICENSE](LICENSE) pour plu
 
 ## 👨‍💻 Auteur
 
-**EL MOUDEN ABDELJALIL**
-- 📧 Email : hind_elmouden@um5.ac.ma
+**EL MOUDEN HIND**
+- 📧 Email : hindelmouden52@gmail,com
 - 🎓 Master en Génie Logiciel
 - 📅 Projet de Fin d'Études - 2025/2026
 
@@ -377,6 +377,6 @@ Ce projet est sous licence **MIT** - voir le fichier [LICENSE](LICENSE) pour plu
 
 **⭐ Si ce projet vous plaît, n'hésitez pas à laisser une étoile ! ⭐**
 
-Développé avec ❤️ par EL MOUDEN ABDELJALIL
+Développé avec ❤️ par EL MOUDEN HIND
 
 </div>
