@@ -1,0 +1,44 @@
+server:
+  port: 8087
+
+spring:
+  application:
+    name: chatbot-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/chatbot_db
+    username: admin
+    password: admin123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: chatbot-service-group
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: "*"
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/recruitment
+
+openai:
+  api-key: YOUR_OPENAI_API_KEY
+  model: gpt-3.5-turbo
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    
+    # Configuration Ollama
+# 🤖 Configuration Ollama
+ollama:
+  api:
+    url: http://localhost:11434
+    model: qwen2:1.5b

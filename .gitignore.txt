@@ -1,0 +1,17 @@
+# Secrets globaux
+*.env
+.env*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Documents Word/Excel temporaires
+~$*
+
+# Dossiers de cache
+.cache/

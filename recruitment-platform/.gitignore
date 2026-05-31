@@ -1,0 +1,84 @@
+# ==================================
+# 🔒 SECRETS - NE JAMAIS COMMITER
+# ==================================
+**/application-secret.yml
+**/application-prod.yml
+*.env
+.env
+.env.local
+
+# ==================================
+# ☕ Java / Maven
+# ==================================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# ==================================
+# 💻 IDE
+# ==================================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+
+# VS Code
+.vscode/
+
+# ==================================
+# 🖥️ Système d'exploitation
+# ==================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================================
+# 📁 Logs et fichiers temporaires
+# ==================================
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# ==================================
+# 🐳 Docker
+# ==================================
+docker-compose.override.yml
+
+# ==================================
+# 📦 Dependencies
+# ==================================
+node_modules/
+
+# ==================================
+# 🔧 Fichiers de build
+# ==================================
+build/
+dist/
+out/
